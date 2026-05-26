@@ -1,0 +1,16 @@
+{
+  "id": "5155185",
+  "name": "tb",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "30308984",
+      "name": "大熊猫",
+      "font_class": "daxiongmao",
+      "unicode": "e70f",
+      "unicode_decimal": 59151
+    }
+  ]
+}
